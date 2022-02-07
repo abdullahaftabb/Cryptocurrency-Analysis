@@ -1,6 +1,8 @@
 # 10.5.1 Use Flask to Create a Web App
 
 # importing our tools
+import utils.transport
+import utils.session
 from flask import Flask, render_template, redirect, url_for
 from flask_pymongo import PyMongo
 import top_10_latest_crypto
